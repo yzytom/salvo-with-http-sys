@@ -8,7 +8,7 @@ license = "MIT"
 [target.'cfg(windows)'.dependencies]
 http = "1"
 http-body-util = "0.1"
-mile-windows-unicrt = { git = "https://github.com/yzytom/Mile.Windows.UniCrt" }
+UniCRT = { git = "https://github.com/yzytom/Mile.Windows.UniCrt" }
 salvo = { version = "1.3", default-features = false, features = ["http1", "catcher-json"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal"] }
 windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Networking_HttpServer", "Win32_Networking_WinSock", "Win32_Security", "Win32_System_IO"] }
